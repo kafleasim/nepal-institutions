@@ -1147,13 +1147,34 @@ share of the local balance.</li>
 </section>
 <section id="a-sources" class="level1 page-a">
 <h1 class="page-a">Sources</h1>
+<p><strong>Data</strong></p>
 <ul>
 <li>Ministry of Finance, Nepal. Red Books (Annual Estimates of
-Expenditure), FY 2069/70–2083/84. mof.gov.np.</li>
-<li>Office of the Auditor General, Nepal. Annual audit reports of local
-governments.</li>
-<li>Election Commission, Nepal. Local election results, 2017 and
-2022.</li>
+Expenditure, in Nepali), FY 2069/70–2083/84. <a href="https://mof.gov.np/category/redbook/">All books on the MoF Red
+Book page</a>.</li>
+<li>Office of the Auditor General, Nepal. Annual reports, including the
+audit of local governments. <a href="https://oag.gov.np/">OAG website,
+annual reports</a> (Nepali and English).</li>
+<li>Election Commission, Nepal. Local election results, 2017 and 2022.
+<a href="https://election.gov.np/">Election Commission</a>; <a href="https://result.election.gov.np/">results portal</a>.</li>
+</ul>
+<p><strong>Rules on conditional grants</strong></p>
+<ul>
+<li>Intergovernmental Fiscal Arrangement Act, 2074 (2017). <a href="https://lawcommission.gov.np/content/13411/intergovernment-finance-management-act--2074/">Law
+Commission text</a> (Nepali).</li>
+<li>Local Government Operation Act, 2074 (2017). <a href="https://lpr.adb.org/resource/local-governance-act-2017-nepal">English
+translation, ADB Law and Policy Reform database</a>.</li>
+<li>Financial Comptroller General Office (FCGO). Consolidated Financial
+Statement (published July 2024), the source of the NRs 22.6 billion of
+refundable conditional grants. <a href="https://old.fcgo.gov.np/storage/uploads/reportpublication/2024-07-21/20240725124752_cfs.pdf">PDF</a>
+(the old FCGO server is slow and timed out in our link check; if it does
+not load, the report is listed on the <a href="https://fcgo.gov.np/">FCGO website</a>).</li>
+</ul>
+<p><strong>Code</strong></p>
+<ul>
+<li>Pipeline scripts <code>1_data/2_code/10</code>–<code>16</code> (Red
+Books) and <code>20_local_capex_drivers.R</code> (local governments), in
+the project repository.</li>
 </ul>
 </section>
 <section id="b-summary" class="level1 page-b">
@@ -1431,38 +1452,45 @@ What the literature says
 <td>Plots are complements, so the last sellers can demand much of the
 project’s value. Remedies: owners vote collectively and share the
 proceeds, or self-assess their land’s value</td>
-<td>Kominers and Weyl 2012; Heller and Hills 2008</td>
+<td><a href="https://doi.org/10.1257/aer.102.3.360">Kominers and Weyl
+2012</a>; <a href="https://scholarship.law.columbia.edu/faculty_scholarship/2068">Heller
+and Hills 2008</a></td>
 </tr>
 <tr>
 <td>Is market value enough?</td>
 <td>No: land also provides a livelihood and insurance. Pay above market
 value, partly in land or jobs</td>
-<td>Ghatak and Mookherjee 2014</td>
+<td><a href="https://doi.org/10.1016/j.jdeveco.2013.01.001">Ghatak and
+Mookherjee 2014</a></td>
 </tr>
 <tr>
 <td>Why do owners refuse offers?</td>
 <td>At Singur, many who refused had land that recorded prices
 undervalued</td>
-<td>Ghatak, Mitra, Mookherjee and Nath 2013</td>
+<td><a href="https://personal.lse.ac.uk/ghatak/singur.pdf">Ghatak,
+Mitra, Mookherjee and Nath 2013</a></td>
 </tr>
 <tr>
 <td>Can compensation itself create moral hazard?</td>
 <td>Yes, if it covers improvements made after a project is announced.
 Fix values at the announcement date</td>
-<td>Blume, Rubinfeld and Shapiro 1984</td>
+<td><a href="https://doi.org/10.2307/1885721">Blume, Rubinfeld and
+Shapiro 1984</a></td>
 </tr>
 <tr>
 <td>What delays Indian projects?</td>
 <td>Land acquisition and clearances are among the main causes in MoSPI
 project data</td>
-<td>Singh 2010</td>
+<td><a href="https://ideas.repec.org/p/cde/cdewps/181.html">Singh
+2010</a></td>
 </tr>
 <tr>
 <td>Is there an alternative to cash?</td>
 <td>Land pooling: owners give up part of their land and receive smaller
 serviced plots worth more (Gujarat’s town planning schemes, Amaravati
 2015, Kathmandu Valley)</td>
-<td>Hong and Needham 2007</td>
+<td><a href="https://www.lincolninst.edu/publications/books/analyzing-land-readjustment/">Hong
+and Needham 2007</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -1592,45 +1620,52 @@ What the literature says on penalty design
 <td>California “A+B” bidding (price plus days, scored with a daily cost
 of delay) finished contracts 30–40% faster; road users’ time savings
 exceeded the extra cost</td>
-<td>Lewis and Bajari 2011</td>
+<td><a href="https://doi.org/10.1093/qje/qjr026">Lewis and Bajari
+2011</a></td>
 </tr>
 <tr>
 <td></td>
 <td>Minnesota contracts with steeper daily delay charges (“lane rental”)
 finished faster; contractors priced the risk into bids</td>
-<td>Lewis and Bajari 2014</td>
+<td><a href="https://doi.org/10.1093/restud/rdu002">Lewis and Bajari
+2014</a></td>
 </tr>
 <tr>
 <td>How big should the penalty be?</td>
 <td>Equal to the social cost of a day’s delay. Caps (often 10% of the
 contract) stop biting once a project is badly late; early-completion
 bonuses make it work both ways</td>
-<td>Lewis and Bajari 2011</td>
+<td><a href="https://doi.org/10.1093/qje/qjr026">Lewis and Bajari
+2011</a></td>
 </tr>
 <tr>
 <td>Lowest price or screening?</td>
 <td>Lowest-price auctions gave lower prices but more cost overruns and
 delays</td>
-<td>Decarolis 2014 (Italy)</td>
+<td><a href="https://doi.org/10.1257/app.6.1.108">Decarolis 2014</a>
+(Italy)</td>
 </tr>
 <tr>
 <td>What are abnormally low bids?</td>
 <td>Often “gambling for resurrection” by firms in trouble; surety bonds
 screen them out</td>
-<td>Calveras, Ganuza and Hauk 2004</td>
+<td><a href="https://doi.org/10.1023/B:REGE.0000028013.76488.44">Calveras,
+Ganuza and Hauk 2004</a></td>
 </tr>
 <tr>
 <td>Fixed price or cost-plus?</td>
 <td>Fixed price disciplines cost but is costly to renegotiate when the
 design is incomplete: finish the design first</td>
-<td>Bajari and Tadelis 2001</td>
+<td><a href="https://doi.org/10.2307/2696361">Bajari and Tadelis
+2001</a></td>
 </tr>
 <tr>
 <td>Is Nepal’s 2026 average-bid rule (§25) safe?</td>
 <td>Italy’s average-bid auctions invited collusion by coordinated bidder
 groups. Alternatives: prequalification on past performance, review of
 low bids, larger bonds for low bids</td>
-<td>Conley and Decarolis 2016</td>
+<td><a href="https://doi.org/10.1257/mic.20130254">Conley and Decarolis
+2016</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -1656,8 +1691,8 @@ prequalification</td>
 </tr>
 <tr>
 <td>Time penalties invite cutting quality</td>
-<td>Raise quality inspection with the penalty (Holmström and Milgrom
-1991, on multitasking)</td>
+<td>Raise quality inspection with the penalty (<a href="https://doi.org/10.1093/jleo/7.special_issue.24">Holmström and
+Milgrom 1991</a>, on multitasking)</td>
 </tr>
 <tr>
 <td>Penalties can’t be enforced when the government shares the
@@ -1713,7 +1748,8 @@ What the literature says for committed funding
 <td>In Ghana a third of over 14,000 local projects started were never
 finished, absorbing a fifth of infrastructure spending; politicians
 start more than the budget can finish</td>
-<td>Williams 2017</td>
+<td><a href="https://doi.org/10.1017/S0003055417000351">Williams
+2017</a></td>
 </tr>
 <tr>
 <td>What do budget rules recommend?</td>
@@ -1726,7 +1762,9 @@ multi-year ceilings and protect ongoing projects</td>
 <td>Are cost estimates reliable?</td>
 <td>Systematically low; large dam budgets needed about a 99% upward
 correction. Fix: reference class forecasting</td>
-<td>Flyvbjerg, Bruzelius and Rothengatter 2003; Ansar et al. 2014</td>
+<td><a href="https://doi.org/10.1017/CBO9781107050891">Flyvbjerg,
+Bruzelius and Rothengatter 2003</a>; <a href="https://doi.org/10.1016/j.enpol.2013.10.069">Ansar et
+al. 2014</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -1750,25 +1788,29 @@ The moral-hazard objection, and how the on-time cases handled it
 <tr>
 <td>Soft budget constraint</td>
 <td>Once money is sunk it is rational to keep funding, so implementers
-expect rescue (Kornai 1986; Dewatripont and Maskin 1995; Kornai, Maskin
-and Roland 2003)</td>
+expect rescue (<a href="https://doi.org/10.1111/j.1467-6435.1986.tb01252.x">Kornai
+1986</a>; <a href="https://doi.org/10.2307/2298076">Dewatripont and
+Maskin 1995</a>; <a href="https://doi.org/10.1257/jel.41.4.1095">Kornai,
+Maskin and Roland 2003</a>)</td>
 <td>Committed did not mean prepaid: payment followed milestones or
 output</td>
 </tr>
 <tr>
 <td>Lock-in of bad projects</td>
 <td>Promoters understate costs to win approval; once committed, the
-project cannot be stopped (Flyvbjerg and Sunstein 2016, against
-Hirschman 1967)</td>
+project cannot be stopped (<a href="https://doi.org/10.1353/sor.2016.0063">Flyvbjerg and Sunstein
+2016</a>, against <a href="https://doi.org/10.5040/9780815755746">Hirschman 1967</a>)</td>
 <td>Design finished and cost fixed before the money was committed</td>
 </tr>
 <tr>
 <td>Renegotiation</td>
 <td>54% of transport and 74% of water concessions in Latin America were
-renegotiated, often in the firm’s favour (Guasch 2004); PPPs also move
-spending off budget (Engel, Fischer and Galetovic 2014)</td>
+renegotiated, often in the firm’s favour (<a href="https://openknowledge.worldbank.org/entities/publication/a50cbcc8-8f22-50d5-b273-f06ea4723e99">Guasch
+2004</a>); PPPs also move spending off budget (<a href="https://doi.org/10.1017/CBO9781139565615">Engel, Fischer and
+Galetovic 2014</a>)</td>
 <td>Someone with money at risk monitored: Khimti’s lenders’ engineer
-(project finance, Esty 2004); Indian Oil as owner and builder</td>
+(project finance, <a href="https://doi.org/10.1111/j.1354-7798.2004.00247.x">Esty 2004</a>);
+Indian Oil as owner and builder</td>
 </tr>
 </tbody>
 </table></div>
@@ -1797,9 +1839,11 @@ budget is small relative to its pipeline</td>
 </tr>
 <tr>
 <td>Optimism has value: some projects should start before every problem
-is solved (Hirschman 1967)</td>
+is solved (<a href="https://doi.org/10.5040/9780815755746">Hirschman
+1967</a>)</td>
 <td>Partly true, but the hidden problems are more often fatal than
-solved (Flyvbjerg and Sunstein 2016)</td>
+solved (<a href="https://doi.org/10.1353/sor.2016.0063">Flyvbjerg and
+Sunstein 2016</a>)</td>
 </tr>
 </tbody>
 </table></div>
@@ -1815,10 +1859,9 @@ helps, but it becomes a monopoly that has to be disciplined.
 Forest Office tree-felling permits on Narayanghat–Butwal, explosives
 permits, no operator for the Nagdhunga tunnel, and the Army, Department
 of Roads and local governments on the Fast Track. The on-time projects
-had one owner from start to finish. A project is an “O-ring” process
-(Kremer 1993): it is complete only when every task is done, and each
-agency, pursuing its own mandate, bears almost none of the cost its
-delay imposes.</p>
+had one owner from start to finish. A project is an “O-ring” process (<a href="https://doi.org/10.2307/2118400">Kremer 1993</a>): it is complete
+only when every task is done, and each agency, pursuing its own mandate,
+bears almost none of the cost its delay imposes.</p>
 </div>
 <p class="tlabel">
 What the literature says on one entity versus many
@@ -1842,25 +1885,28 @@ What the literature says on one entity versus many
 <td>One party that designs, builds and sometimes operates weighs how
 building choices affect later costs; best when quality is hard to
 contract but performance is measurable</td>
-<td>Hart 2003; Iossa and Martimort 2015</td>
+<td><a href="https://doi.org/10.1111/1468-0297.00119">Hart 2003</a>; <a href="https://doi.org/10.1111/jpet.12114">Iossa and Martimort
+2015</a></td>
 </tr>
 <tr>
 <td>In-house or contracted out?</td>
 <td>A private provider cuts cost but may cut quality the contract does
 not specify</td>
-<td>Hart, Shleifer and Vishny 1997</td>
+<td><a href="https://doi.org/10.1162/003355300555448">Hart, Shleifer and
+Vishny 1997</a></td>
 </tr>
 <tr>
 <td>Which agencies perform in weak states?</td>
 <td>Those with political protection, control over staff and a narrow
 mission (e.g. Delhi Metro under E. Sreedharan)</td>
-<td>Roll 2014</td>
+<td><a href="https://doi.org/10.4324/9781315857718">Roll 2014</a></td>
 </tr>
 <tr>
 <td>Autonomy or monitoring?</td>
 <td>In Nigeria, more staff autonomy went with more completed projects;
 more incentive and monitoring practices with fewer</td>
-<td>Rasul and Rogger 2018</td>
+<td><a href="https://doi.org/10.1111/ecoj.12418">Rasul and Rogger
+2018</a></td>
 </tr>
 <tr>
 <td>Does a company form help?</td>
@@ -1875,7 +1921,8 @@ Nepal’s NEA subsidiaries were as late as NEA</td>
 The monopoly problem and how to discipline it
 </p>
 <p>A single provider knows its costs better than the government and can
-earn rents from that (Laffont and Tirole 1993).</p>
+earn rents from that (<a href="https://ideas.repec.org/b/mtp/titles/0262121743.html">Laffont and
+Tirole 1993</a>).</p>
 <div class="gl-table-wrap"><table>
 <colgroup>
 <col style="width: 33%" />
@@ -1894,13 +1941,13 @@ earn rents from that (Laffont and Tirole 1993).</p>
 <td>Competition for the market</td>
 <td>Tender the bundled contract competitively, rather than splitting the
 work</td>
-<td>Demsetz 1968</td>
+<td><a href="https://doi.org/10.1086/466643">Demsetz 1968</a></td>
 </tr>
 <tr>
 <td>Yardstick competition</td>
 <td>Judge each provider against comparable packages or agencies; India’s
 monthly project report makes this possible</td>
-<td>Shleifer 1985</td>
+<td><a href="https://doi.org/10.2307/2555560">Shleifer 1985</a></td>
 </tr>
 <tr>
 <td>Lots under one integrator</td>
@@ -1984,32 +2031,39 @@ What the literature says
 <td>People systematically underestimate how long tasks take. Fixes:
 reference class forecasting, fixed optimism-bias uplifts (UK Treasury
 Green Book)</td>
-<td>Kahneman and Tversky 1979; Flyvbjerg 2008</td>
+<td><a href="https://apps.dtic.mil/sti/pdfs/ADA047747.pdf">Kahneman and
+Tversky 1979</a>; <a href="https://doi.org/10.1080/09654310701747936">Flyvbjerg 2008</a></td>
 </tr>
 <tr>
 <td>Why start more than can be finished?</td>
 <td>Before elections, incumbents shift spending toward visible items;
 credit comes for starting</td>
-<td>Drazen and Eslava 2010; Williams 2017</td>
+<td><a href="https://doi.org/10.1016/j.jdeveco.2009.01.001">Drazen and
+Eslava 2010</a>; <a href="https://doi.org/10.1017/S0003055417000351">Williams 2017</a></td>
 </tr>
 <tr>
 <td>Do officials’ careers matter?</td>
 <td>Indian civil servants are transferred often, more so after political
 change; performance responds to promotion prospects</td>
-<td>Iyer and Mani 2012; Bertrand, Burgess, Chawla and Xu 2020</td>
+<td><a href="https://doi.org/10.1162/REST_a_00183">Iyer and Mani
+2012</a>; <a href="https://doi.org/10.1093/restud/rdz029">Bertrand,
+Burgess, Chawla and Xu 2020</a></td>
 </tr>
 <tr>
 <td>Does monitoring work?</td>
 <td>Central audits of Indonesian village roads reduced missing
 expenditure; grassroots monitoring did much less. India’s PRAGATI
 reviews are a case study, not a causal test</td>
-<td>Olken 2007; Dutta and Pandya 2024</td>
+<td><a href="https://doi.org/10.1086/517935">Olken 2007</a>; <a href="https://www.sbs.ox.ac.uk/news/how-indias-pragati-digital-platform-has-accelerated-its-infrastructure-revolution-said-business-school-gates-foundation-case-study">Dutta
+and Pandya 2024</a></td>
 </tr>
 <tr>
 <td>Can incentives backfire?</td>
 <td>Yes, when the work has several dimensions and only one is
 rewarded</td>
-<td>Holmström and Milgrom 1991; Rasul and Rogger 2018</td>
+<td><a href="https://doi.org/10.1093/jleo/7.special_issue.24">Holmström
+and Milgrom 1991</a>; <a href="https://doi.org/10.1111/ecoj.12418">Rasul
+and Rogger 2018</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -2360,11 +2414,12 @@ Parliament as of December 2026</td>
 <td>2016 rule: 80% of land before award for BOT highways. May 2025
 circular: 90% of right of way notified before bids, compensation awarded
 before the letter of award</td>
-<td>Public Procurement (Second Amendment) Act 2083 (July 2026, after an
-April ordinance), §4क: no call for bids until the site is arranged,
-trees and structures can be removed, compensation is budgeted and any
-required environmental study is approved; no procurement without budget.
-The fiscal act of 2076 BS already required land status and DPR before
+<td><a href="https://ppmo.gov.np/content/13336/public-procurement--second-amendment--act--2083/">Public
+Procurement (Second Amendment) Act 2083</a> (July 2026, after an April
+ordinance), §4क: no call for bids until the site is arranged, trees and
+structures can be removed, compensation is budgeted and any required
+environmental study is approved; no procurement without budget. The
+fiscal act of 2076 BS already required land status and DPR before
 budgeting; compliance was weak. On one World Bank-financed road, land
 took 35 months, 150% longer than planned</td>
 </tr>
@@ -2372,7 +2427,8 @@ took 35 months, 150% longer than planned</td>
 <td>Award rule and contract</td>
 <td>EPC, hybrid annuity and BOT for roads; tariff-based bids for
 transmission; concessions for airports. PPP roads take longer to prepare
-but have shorter construction and fewer time overruns (Singh 2018)</td>
+but have shorter construction and fewer time overruns (<a href="https://www.theigc.org/sites/default/files/2018/06/Singh-2018-working-paper.pdf">Singh
+2018</a>)</td>
 <td>Lowest bid until 2026; bids 40–50% below estimate, a 20%
 mobilisation advance, then abandonment were common. Since the 2026
 amendment (§25), bids more than 30% below the approved estimate are
@@ -2414,8 +2470,8 @@ procurement rules and drafted a new land law. The procurement rules are
 now law; the land law is not.
 </p>
 <p>The new government used an ordinance to amend the Public Procurement
-Act 2063 in April 2026. Parliament replaced the ordinance with the
-Public Procurement (Second Amendment) Act 2083 in July 2026. Two of its
+Act 2063 in April 2026. Parliament replaced the ordinance with the <a href="https://ppmo.gov.np/content/13336/public-procurement--second-amendment--act--2083/">Public
+Procurement (Second Amendment) Act 2083</a> in July 2026. Two of its
 changes go to the causes of delay in section 1: no call for bids until
 the site and the compensation money are ready, and no more lowest-bid
 awards. A third measure, a new land acquisition law drafted by the Home
@@ -2459,15 +2515,15 @@ who may start preliminary proceedings (§5)</td>
 <tr>
 <td>2083/01/17</td>
 <td>30 April 2026</td>
-<td>President issues the Public Procurement (Second Amendment) Ordinance
-2083 under Article 114</td>
+<td>President issues the Public Procurement (Second Amendment) <a href="https://lawcommission.gov.np/content/13563/public-procurement--second-amendment--ordinance--2083/">Ordinance
+2083</a> under Article 114</td>
 </tr>
 <tr>
 <td>2083/03/25</td>
 <td>9 July 2026</td>
-<td>Public Procurement (Second Amendment) Act 2083 certified and
-published in the Nepal Gazette (extraordinary issue 22); the law in
-force</td>
+<td><a href="https://ppmo.gov.np/content/13336/public-procurement--second-amendment--act--2083/">Public
+Procurement (Second Amendment) Act 2083</a> certified and published in
+the Nepal Gazette (extraordinary issue 22); the law in force</td>
 </tr>
 <tr>
 <td>2083/04/13</td>
@@ -2683,11 +2739,11 @@ Assessment
 <tbody>
 <tr>
 <td>Bids 40–50% below the estimate followed by abandonment, as on the
-Postal Highway. Screening abnormally low bids reduces overruns
-(Decarolis 2014; Calveras, Ganuza and Hauk 2004)</td>
+Postal Highway. Screening abnormally low bids reduces overruns (<a href="https://doi.org/10.1257/app.6.1.108">Decarolis 2014</a>; <a href="https://doi.org/10.1023/B:REGE.0000028013.76488.44">Calveras,
+Ganuza and Hauk 2004</a>)</td>
 <td>Average-bid rules invite collusion: in Italy, coordinated groups of
-bidders moved the average (Conley and Decarolis 2016). Few bidders per
-contract makes this easier</td>
+bidders moved the average (<a href="https://doi.org/10.1257/mic.20130254">Conley and Decarolis
+2016</a>). Few bidders per contract makes this easier</td>
 </tr>
 <tr>
 <td>A clear, rule-based award, less open to discretion in
@@ -2851,8 +2907,8 @@ Assessment
 <tbody>
 <tr>
 <td>A social impact assessment and public hearing before acquisition,
-where the Singur evidence suggests resistance starts (Ghatak et
-al. 2013)</td>
+where the Singur evidence suggests resistance starts (<a href="https://personal.lse.ac.uk/ghatak/singur.pdf">Ghatak et
+al. 2013</a>)</td>
 <td>It is not law, and no date has been announced for tabling it</td>
 </tr>
 <tr>
@@ -2950,151 +3006,723 @@ and terrain; no regression controls yet.</li>
 </section>
 <section id="b-sources" class="level1 page-b">
 <h1 class="page-b">Sources</h1>
+<p>Links were checked on 24 December 2026. Nepali-language sources are
+marked. Some sites (ADB, PIB, IMF) block automated checks but open
+normally in a browser.</p>
+<p><strong>Project documents and data</strong></p>
 <ul>
-<li>World Bank Implementation Completion Reports and ADB Project
-Completion Reports for Nepal projects (IATI file
-adb.org/iati/iati-activities-np.xml).</li>
-<li>Ministry of Statistics and Programme Implementation, India. Flash
-Report on Central Sector Infrastructure Projects, January, February,
-March, April, July and October 2026.</li>
-<li>Ratopati, “Fast Track only 50% progress in a decade” (October 2026);
-Bizmandu (17 December 2026); Onlinekhabar, Supreme Court order on
-Khokana–Bungmati (9 December 2026).</li>
-<li>Kathmandu Post, Nagdhunga deadline extension (February 2023) and
-operator selection (February 2026); JICA (October 2026).</li>
-<li>Government of Nepal. Public Procurement (Second Amendment) Act, 2083
-(certified 2083/03/25), and Ordinance, 2083 (certified 2083/01/17).
-Nepal Gazette; copies at ppmo.gov.np and lawcommission.gov.np.</li>
-<li>Ministry of Home Affairs, Nepal. Preliminary draft bill to amend and
-consolidate land acquisition law (Land Acquisition Act, 2081), posted
-for comment April 2025. moha.gov.np.</li>
-<li>Kathmandu Post (16 July and 30 November 2026), Ratopati and
-Republica on the 2026 Public Procurement Act amendments; Ekantipur (26
-September 2026) on the land acquisition draft.</li>
-<li>World Bank (2026), “Why Nepal struggles to build infrastructure and
-what can be done about it”.</li>
-<li>Ministry of Road Transport and Highways, India: land acquisition
-guidelines (2016) and milestone circular (May 2025).</li>
-<li>Singh, R. (2018). Public–private partnerships vs. traditional
-contracts for highways. IGC working paper.</li>
-<li>Dutta, S. and Pandya, M. (2024). From Gridlock to Growth: How
-Leadership Enables India’s PRAGATI Ecosystem. Saïd Business School,
-University of Oxford.</li>
-<li>PMO and PIB releases on the Bundelkhand Expressway (2022) and
-PRAGATI; ThePrint and CAG reports on Delhi Metro; Airport Technology on
-Delhi Terminal 3; PIB on Mopa airport.</li>
+<li>World Bank Implementation Completion Reports and IEG reviews: see
+the <a href="https://projects.worldbank.org/en/projects-operations/projects-list?countrycode_exact=NP">World
+Bank Nepal project list</a>; the project pages are linked by ID in the
+table below.</li>
+<li>ADB Project Completion Reports: <a href="https://www.adb.org/iati/iati-activities-np.xml">ADB IATI activity
+file for Nepal</a> and the <a href="https://www.adb.org/projects/country/nep">ADB Nepal projects
+list</a>.</li>
+<li>Ministry of Statistics and Programme Implementation (MoSPI), India.
+Flash Report on Central Sector Infrastructure Projects (PAIMANA), 2026:
+<a href="https://www.mospi.gov.in/uploads/release_calendar/1772018007609_FlashReport_January_2026.pdf">January</a>,
+<a href="https://www.mospi.gov.in/uploads/release_calendar/1774601220124_FlashReport_February_2026.pdf">February</a>,
+<a href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1777023713556_6e42b5c9-26c0-4301-8b74-7a12428cc83d_FlashReport_March_2026.pdf">March</a>,
+<a href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1779688125413_332125c5-1fb9-4d23-87ca-dd89fc14cd15_Flash_Report_April_2026.pdf">April</a>,
+<a href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1787656864174_db1695c9-b038-4c20-964f-8cf5f2cdda5f_FlashReport_July_2026_.pdf">July</a>,
+<a href="https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_(1)_.pdf">October</a>
+(PDFs).</li>
+<li>World Bank (2026). <a href="https://www.worldbank.org/en/news/feature/2026/03/13/why-nepal-struggles-to-build-infrastructure-and-what-can-be-done-about-it">Why
+Nepal struggles to build infrastructure and what can be done about
+it</a>. Feature, 13 March 2026.</li>
 </ul>
+<p><strong>The three late projects</strong></p>
+<ul>
+<li>Kathmandu–Terai Fast Track: Ratopati, <a href="https://www.ratopati.com/story/598177/kathmandu-terai-fast-track-only-50-percent-progress-in-a-decade">Fast
+Track only 50% progress in a decade</a> (Nepali, October 2026); <a href="https://bizmandu.com/content/20261217155230.html">Bizmandu</a>
+(Nepali, 17 December 2026); Onlinekhabar, <a href="https://www.onlinekhabar.com/2026/12/2074054/fast-track-project-supreme-court-orders-to-resolve-khokana-bungmati-dispute-through-talks">Supreme
+Court orders talks on the Khokana–Bungmati dispute</a> (Nepali, December
+2026).</li>
+<li>Nagdhunga–Sisnekhola tunnel: Kathmandu Post, <a href="https://kathmandupost.com/money/2023/02/21/nagdhunga-tunnel-project-deadline-extended-by-a-year">deadline
+extended by a year</a> (21 February 2023) and <a href="https://kathmandupost.com/national/2026/02/17/nagdhunga-sisnekhola-tunnel-road-operations-delayed-as-service-provider-selection-lingers">operations
+delayed as service-provider selection lingers</a> (17 February 2026); <a href="https://www.jica.go.jp/english/overseas/nepal/information/press/2026/1583892_70955.html">JICA
+press release</a> (2026).</li>
+<li>Narayanghat–Butwal road: Ekantipur, <a href="https://ekantipur.com/business/2025/07/19/butwal-narayangadh-road-barely-70-percent-work-in-7-years-deadline-being-extended-for-the-fourth-time-29-48.html">barely
+70% of work in seven years, deadline extended a fourth time</a> (Nepali,
+19 July 2025) and <a href="https://ekantipur.com/business/2026/03/03/3-km-of-blacktop-11-km-of-slope-on-the-narayangadh-butwal-road-11-42.html">3
+km of blacktop, 11 km of slope</a> (Nepali, 3 March 2026).</li>
+<li>Related Nepal coverage: Republica, <a href="https://myrepublica.nagariknetwork.com/news/postal-highway-deadline-extended-five-times-but-construction-still-incomplete">Postal
+Highway deadline extended five times</a>; Kathmandu Post, <a href="https://kathmandupost.com/columns/2021/08/25/nepal-s-archaic-land-acquisition-laws">Nepal’s
+archaic land acquisition laws</a> (25 August 2021); Ekantipur, <a href="https://ekantipur.com/opinion/2026/06/08/en/why-does-the-national-planning-bank-always-fail-18-47.html">why
+multi-year planning keeps failing</a> (Nepali, 8 June 2026).</li>
+</ul>
+<p><strong>Nepal’s laws and bills</strong></p>
+<ul>
+<li><a href="https://ppmo.gov.np/content/13336/public-procurement--second-amendment--act--2083/">Public
+Procurement (Second Amendment) Act, 2083</a> (certified 2083/03/25;
+Nepali; PPMO) and its <a href="https://dop.gov.np/content/12817/2083-76-ari-22-2083-3-25/">Nepal
+Gazette listing</a>.</li>
+<li><a href="https://lawcommission.gov.np/content/13563/public-procurement--second-amendment--ordinance--2083/">Public
+Procurement (Second Amendment) Ordinance, 2083</a> (certified
+2083/01/17; Nepali; Law Commission).</li>
+<li><a href="https://hr.parliament.gov.np/uploads/attachments/abe8e57gjf16r8b6.pdf">Public
+Procurement (Second Amendment) Bill, 2083, as tabled in the House of
+Representatives</a> (Nepali, PDF).</li>
+<li><a href="https://www.lawcommission.gov.np/content/12247/12247-land-acquisition-act-2034/">Land
+Acquisition Act, 2034 (1977), consolidated to 2082</a> (Nepali; Law
+Commission).</li>
+<li>Ministry of Home Affairs. <a href="https://moha.gov.np/post/sa-jha-va-upalb-thha-gara-iitha-na-sama-bna-thhama-jaga-ga-pa-ra-pa-ta-sama-bna">Draft
+Land Acquisition Act, 2081, and call for comments</a> (Nepali, posted
+April 2025).</li>
+<li>House of Representatives, <a href="https://hr.parliament.gov.np/np/bills">bills list</a> (Nepali,
+checked 24 December 2026).</li>
+</ul>
+<p><strong>Press coverage of the 2026 rule changes</strong></p>
+<ul>
+<li>Kathmandu Post, <a href="https://kathmandupost.com/national/2026/07/16/government-tightens-procurement-law-with-criminal-penalties-faster-bidding-and-pricing-reforms">Government
+tightens procurement law with criminal penalties, faster bidding and
+pricing reforms</a> (16 July 2026) and <a href="https://kathmandupost.com/money/2026/11/30/government-tightens-rules-on-awarding-construction-contracts">Government
+tightens rules on awarding construction contracts</a> (30 November
+2026).</li>
+<li>Ratopati, <a href="https://english.ratopati.com/story/61099/now-contracts-will-not-be-awarded-without-ensuring-the-site-and-budget-and-a-government-procurement-service-office-will-be-established">No
+contracts without site and budget; a procurement service office to be
+set up</a>; <a href="https://www.ratopati.com/story/483688/government-seeks-suggestions-to-amend-land-acquisition-act">Government
+seeks suggestions to amend the Land Acquisition Act</a> (Nepali, 10
+April 2025).</li>
+<li>Republica, <a href="https://myrepublica.nagariknetwork.com/news/nepals-new-bidding-law-rewards-the-losing-bid-84-43.html">Nepal’s
+new bidding law rewards the losing bid</a>; <a href="https://myrepublica.nagariknetwork.com/news/new-public-procurement-rule-contract-awards-to-lowest-bidders-end-95-39.html">Contract
+awards to lowest bidders end</a>; <a href="https://myrepublica.nagariknetwork.com/news/new-law-aims-to-curb-low-bidding-ensure-timely-implementation-of-projects">New
+law aims to curb low bidding</a>.</li>
+<li>Onlinekhabar, <a href="https://www.onlinekhabar.com/2026/07/1984940/9-bills-approved-for-submission-to-the-federal-parliament-which-ones">Nine
+bills approved for submission to the federal parliament</a> (Nepali, 29
+July 2026).</li>
+<li>Ekantipur, <a href="https://ekantipur.com/news/2026/09/26/laws-are-being-introduced-to-give-provincial-and-local-levels-the-right-to-acquire-land-54-13.html">Laws
+to give provinces and local governments the right to acquire land</a>
+(Nepali, 26 September 2026).</li>
+</ul>
+<p><strong>India: policies and success cases</strong></p>
+<ul>
+<li>Ministry of Road Transport and Highways. <a href="https://morth.gov.in/sites/default/files/circulars_document/LA-2016.04.19-Guidelines%20for%20Monitoring%20of%20Land%20Acquisition%20for%20NH%20projects.pdf">Guidelines
+for monitoring land acquisition for NH projects</a> (19 April 2016,
+PDF); May 2025 milestone framework, summarised by <a href="https://foxmandal.in/news/new-milestone-framework-for-national-highway-projects/">Fox
+Mandal</a>.</li>
+<li>Right to Fair Compensation and Transparency in Land Acquisition,
+Rehabilitation and Resettlement Act, 2013: <a href="https://prsindia.org/files/bills_acts/bills_parliament/2011/LAAR_Bill_as_passed_by_LS.pdf">bill
+as passed, PRS India</a>; World Bank blog, <a href="https://blogs.worldbank.org/endpovertyinsouthasia/how-fair-fair-compensation-under-india-s-new-land-acquisition-act">How
+fair is fair compensation under India’s new land acquisition
+act?</a></li>
+<li>PRAGATI: <a href="https://pib.gov.in/PressReleasePage.aspx?PRID=2080250">PIB release
+on PRAGATI</a>; Dutta, S. and Pandya, M. (2024), <a href="https://www.sbs.ox.ac.uk/news/how-indias-pragati-digital-platform-has-accelerated-its-infrastructure-revolution-said-business-school-gates-foundation-case-study">From
+Gridlock to Growth: How Leadership Enables India’s PRAGATI
+Ecosystem</a>, Saïd Business School, Oxford.</li>
+<li>Bundelkhand Expressway: <a href="https://pib.gov.in/PressReleasePage.aspx?PRID=1841987">PIB release
+on the expressway’s opening</a> (2022).</li>
+<li>Mopa (Manohar International) airport, Goa: <a href="https://pib.gov.in/PressReleasePage.aspx?PRID=1888899">PIB release
+on the airport’s opening</a> (2022).</li>
+<li>Jaynagar–Kurtha cross-border railway: <a href="https://pib.gov.in/PressReleasePage.aspx?PRID=1689207">PIB
+release</a>.</li>
+<li>Delhi Metro Phase 1: ThePrint, <a href="https://theprint.in/india/governance/a-well-planned-and-efficient-delhi-metro-tracing-16-year-journey-of-capitals-lifeline/166802/">Tracing
+the 16-year journey of the capital’s lifeline</a>; CAG, <a href="https://cag.gov.in/uploads/old_reports/union/union_performance/2007_2008/Commercial/Report_no_17/overview.pdf">Report
+No. 17 of 2007–08 (DMRC)</a> (PDF).</li>
+<li>Delhi airport Terminal 3: Airport Technology, <a href="https://www.airport-technology.com/projects/indira-gandhi-international-airport-terminal-3/">Indira
+Gandhi International Airport Terminal 3</a>.</li>
+<li>Dedicated freight corridors: Business Standard, <a href="https://www.business-standard.com/article/economy-policy/east-west-dedicated-freight-corridors-delayed-again-2-yr-extension-sought-122053000308_1.html">East
+and West DFCs delayed again</a> (May 2022); The Core, <a href="https://www.thecore.in/business/land-acquisition-holds-up-completion-of-western-dedicated-freight-corridor-557054">Land
+acquisition holds up the Western DFC</a>.</li>
+<li>Singh, R. (2018). <a href="https://www.theigc.org/sites/default/files/2018/06/Singh-2018-working-paper.pdf">Public–private
+partnerships vs. traditional contracts for highways</a>. IGC working
+paper (PDF).</li>
+</ul>
+<p><strong>Project sources (long list)</strong></p>
+<p>One row per project in the long list, generated from
+<code>large_projects_longlist.csv</code> by
+<code>make_project_sources.py</code>. Grade: A = evaluation or loan
+document; B = consistent press or official statements; C = single
+source, to verify.</p>
+<!-- project-sources:start -->
+<div class="gl-table-wrap"><table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>ID</th>
+<th>Project</th>
+<th>Grade</th>
+<th>Sources</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>H01</td>
+<td>Kulekhani I hydropower (storage)</td>
+<td>B</td>
+<td><a href="https://nepjol.info/index.php/HN/article/view/1152/1167">NepJOL
+article</a>; <a href="https://projects.worldbank.org/en/projects-operations/project-detail/P010091">World
+Bank P010091</a></td>
+</tr>
+<tr>
+<td>H02</td>
+<td>Marsyangdi hydropower</td>
+<td>A</td>
+<td><a href="https://projects.worldbank.org/en/projects-operations/project-detail/P010200">World
+Bank P010200</a></td>
+</tr>
+<tr>
+<td>H03</td>
+<td>Khimti I hydropower (first private BOOT)</td>
+<td>B</td>
+<td><a href="https://hpl.com.np/projects/">Himal Power Ltd</a>; <a href="https://www.waterpowermagazine.com/analysis/experience-from-private-hydro-development/">Water
+Power Magazine</a>; <a href="https://www.researchgate.net/publication/305662607_Turnkey_Contract_-_A_Management_Challenge_under_Himalayan_Geological_Condition">ResearchGate
+paper</a></td>
+</tr>
+<tr>
+<td>H17</td>
+<td>Chilime hydropower (local-share NEA subsidiary)</td>
+<td>C</td>
+<td><a href="https://en.wikipedia.org/wiki/Chilime_Hydropower_Plant">Wikipedia</a>;
+<a href="https://chilime.com.np/en/plant/">Chilime Hydropower</a></td>
+</tr>
+<tr>
+<td>H04</td>
+<td>Kali Gandaki A hydropower</td>
+<td>A</td>
+<td><a href="https://www.adb.org/documents/performance-evaluation-report-nepal-kali-gandaki-hydroelectric-project">ADB</a>;
+<a href="https://nepalitimes.com/adb-silence-on-kali-gandaki">Nepali
+Times</a></td>
+</tr>
+<tr>
+<td>H05</td>
+<td>Middle Marsyangdi hydropower</td>
+<td>B</td>
+<td><a href="https://myrepublica.nagariknetwork.com/news/huge-rise-in-construction-cost-needs-further-explanation">Republica</a>;
+<a href="https://www.kfw-entwicklungsbank.de/PDF/Evaluierung/Ergebnisse-und-Publikationen/PDF-Dokumente-L-P_EN/Nepal_Marsyangdi_2017_E.pdf">KfW
+evaluation</a></td>
+</tr>
+<tr>
+<td>H06</td>
+<td>Chameliya hydropower</td>
+<td>B</td>
+<td><a href="https://kathmandupost.com/money/2017/12/24/nepal-takes-a-decade-to-build-hydro-project">Kathmandu
+Post</a>; <a href="https://kathmandupost.com/money/2018/02/11/30mw-chameliya-officially-begins-power-production">Kathmandu
+Post (2)</a></td>
+</tr>
+<tr>
+<td>H07</td>
+<td>Upper Tamakoshi hydropower</td>
+<td>B</td>
+<td><a href="https://myrepublica.nagariknetwork.com/news/estimated-cost-of-upper-tamakoshi-hydropower-project-crosses-rs-52-billion-due-to-delay-in-construction">Republica</a>;
+<a href="https://kathmandupost.com/money/2016/12/22/completion-deadline-pushed-back-again">Kathmandu
+Post</a></td>
+</tr>
+<tr>
+<td>H08</td>
+<td>Kulekhani III hydropower</td>
+<td>B</td>
+<td><a href="https://kathmandupost.com/money/2019/10/15/kulekhani-iii-stirs-to-life-after-12-years-in-development">Kathmandu
+Post</a></td>
+</tr>
+<tr>
+<td>H09</td>
+<td>Upper Trishuli 3A hydropower</td>
+<td>B</td>
+<td><a href="https://www.mof.gov.np/public/uploads/document/file/20110228081915.pdf">Ministry
+of Finance</a>; <a href="https://kathmandupost.com/money/2019/08/02/upper-trishuli-3a-hydropower-plant-ready-to-go-full-throttle">Kathmandu
+Post</a></td>
+</tr>
+<tr>
+<td>H10</td>
+<td>Rahughat hydropower</td>
+<td>C</td>
+<td><a href="https://english.khabarhub.com/?p=476774">Khabarhub</a>; <a href="https://myrepublica.nagariknetwork.com/news/rahughat-hydropower-project-connected-to-national-power-transmission-grid-28-60.html">Republica</a></td>
+</tr>
+<tr>
+<td>H11</td>
+<td>Tanahu hydropower (storage)</td>
+<td>B</td>
+<td><a href="https://www.jica.go.jp/english/our_work/evaluation/oda_loan/economic_cooperation/c8h0vm000001rdjt-att/nepal_130313_01.pdf">JICA</a>;
+<a href="https://kathmandupost.com/money/2024/12/12/nepal-s-third-storage-type-project-expected-to-be-completed-by-may-2026">Kathmandu
+Post</a>; <a href="https://www.adb.org/projects/43281-013/main">ADB
+43281-013</a></td>
+</tr>
+<tr>
+<td>H12</td>
+<td>Upper Trishuli-1 hydropower (largest FDI IPP)</td>
+<td>B</td>
+<td><a href="https://kathmandupost.com/columns/2026/03/17/a-case-study-of-the-first-fdi-hydropower-project-in-nepal">Kathmandu
+Post</a>; <a href="https://www.andritz.com/hydro-en/hydronews/hn36/upper-trishuli-1-nepal">Andritz</a></td>
+</tr>
+<tr>
+<td>H13</td>
+<td>Arun III hydropower</td>
+<td>B</td>
+<td><a href="https://sjvn.nic.in/en/arun-iii-hep">SJVN</a>; <a href="https://powerline.net.in/2024/06/06/sjvns-900-mw-project-in-nepal-to-start-power-generation-from-2025/">Powerline</a></td>
+</tr>
+<tr>
+<td>H14</td>
+<td>Budhigandaki hydropower (storage)</td>
+<td>B</td>
+<td><a href="https://ekantipur.com/business/2026/01/20/en/budhi-gandaki-which-was-struggling-with-investment-modality-found-a-way-out-12-02.html">Ekantipur
+(Nepali)</a>; <a href="https://dialogue.earth/en/water/budhi-gandaki-nepals-mega-dam-remains-a-mirage/">Dialogue
+Earth</a></td>
+</tr>
+<tr>
+<td>H15</td>
+<td>Kabeli-A hydropower</td>
+<td>A</td>
+<td><a href="https://projects.worldbank.org/en/projects-operations/project-detail/P122406">World
+Bank P122406</a></td>
+</tr>
+<tr>
+<td>H16</td>
+<td>Upper Karnali hydropower (export)</td>
+<td>C</td>
+<td>to verify (PDA 2014, no construction)</td>
+</tr>
+<tr>
+<td>T01</td>
+<td>Dhalkebar-Muzaffarpur 400 kV cross-border line</td>
+<td>C</td>
+<td>to verify</td>
+</tr>
+<tr>
+<td>T02</td>
+<td>Hetauda-Dhalkebar-Inaruwa 400 kV line</td>
+<td>B</td>
+<td><a href="https://www.spotlightnepal.com/2026/12/10/400-kv-hetaudadhalkebar-transmission-completed-after-a-decade/">Spotlight
+Nepal</a>; <a href="https://english.onlinekhabar.com/hetauda-dhalkebar-400-kv-transmission-line-completed-set-to-come-into-operation.html">Onlinekhabar</a>;
+<a href="https://projects.worldbank.org/en/projects-operations/project-detail/P115767">World
+Bank P115767</a></td>
+</tr>
+<tr>
+<td>T03</td>
+<td>Khimti-Dhalkebar 220 kV line</td>
+<td>B</td>
+<td><a href="https://kathmandupost.com/money/2017/01/18/first-phase-complete">Kathmandu
+Post</a>; <a href="https://www.accountabilitycounsel.org/wp-content/uploads/2017/10/Nepal-Khimti-Dhalkebar-Complaint.pdf">Accountability
+Counsel</a>; <a href="https://projects.worldbank.org/en/projects-operations/project-detail/P043311">World
+Bank P043311</a></td>
+</tr>
+<tr>
+<td>T04</td>
+<td>SASEC Power System Expansion (Kaligandaki corridor and others)</td>
+<td>A</td>
+<td><a href="https://www.adb.org/iati/iati-activities-np.xml">ADB</a>;
+<a href="https://www.adb.org/projects/44219-014/main">ADB
+44219-014</a></td>
+</tr>
+<tr>
+<td>T05</td>
+<td>MCC Nepal Compact (400 kV line + road maintenance)</td>
+<td>B</td>
+<td><a href="https://kathmandupost.com/national/2026/12/08/nepal-us-formalise-extension-of-mcc-projects-by-a-year">Kathmandu
+Post</a>; <a href="https://mcc.gov/where-we-work/program/nepal-compact">MCC</a></td>
+</tr>
+<tr>
+<td>R01</td>
+<td>Kathmandu-Terai/Madhesh Fast Track expressway</td>
+<td>B</td>
+<td><a href="https://kathmandupost.com/national/2026/09/23/expressway-deadline-extended-for-third-time-as-project-nears-a-decade-with-half-the-work-unfinished">Kathmandu
+Post</a>; <a href="https://ekantipur.com/business/2026/05/23/en/11-months-left-for-expressway-construction-physical-progress-only-48-percent-44-54.html">Ekantipur
+(Nepali)</a>; <a href="https://www.ratopati.com/story/598177/kathmandu-terai-fast-track-only-50-percent-progress-in-a-decade">Ratopati
+(Nepali)</a>; <a href="https://www.onlinekhabar.com/2026/12/2074054/fast-track-project-supreme-court-orders-to-resolve-khokana-bungmati-dispute-through-talks">Onlinekhabar
+(Nepali)</a></td>
+</tr>
+<tr>
+<td>R02</td>
+<td>Pushpalal Mid-Hill Highway</td>
+<td>B</td>
+<td><a href="https://ekantipur.com/business/2026/08/18/en/only-84-percent-of-the-work-on-the-mid-hill-highway-has-been-completed-in-two-decades-27-12.html">Ekantipur
+(Nepali)</a>; <a href="https://en.himalpress.com/mid-hills-highway-64-work-progress-in-16-years/">Himal
+Press</a></td>
+</tr>
+<tr>
+<td>R03</td>
+<td>Postal Highway (Hulaki Rajmarg)</td>
+<td>B</td>
+<td><a href="https://ekantipur.com/business/2024/11/28/en/the-postal-highway-was-not-built-even-in-a-decade-and-a-half-00-05.html">Ekantipur
+(Nepali)</a>; <a href="https://myrepublica.nagariknetwork.com/news/postal-highway-deadline-extended-five-times-but-construction-still-incomplete">Republica</a></td>
+</tr>
+<tr>
+<td>R04</td>
+<td>Karnali Corridor (north-south)</td>
+<td>B</td>
+<td><a href="https://kathmandupost.com/national/2026/06/09/nepal-s-pride-projects-dogged-by-delays-and-repeated-extensions">Kathmandu
+Post</a>; <a href="https://english.ratopati.com/story/60989/the-state-of-pride-projects-that-have-been-under-construction-for-decades-is-shameful-what-is-the-progress-of-which-projects">Ratopati</a></td>
+</tr>
+<tr>
+<td>R05</td>
+<td>Kaligandaki Corridor (north-south)</td>
+<td>B</td>
+<td><a href="https://www.en.meroauto.com/nepals-billion-rupee-national-pride-roads-fall-behind-schedule-where-does-each-project-stand/">MeroAuto</a></td>
+</tr>
+<tr>
+<td>R06</td>
+<td>Koshi Corridor (north-south)</td>
+<td>B</td>
+<td><a href="https://www.en.meroauto.com/nepals-billion-rupee-national-pride-roads-fall-behind-schedule-where-does-each-project-stand/">MeroAuto</a></td>
+</tr>
+<tr>
+<td>R07</td>
+<td>BP Highway (Banepa-Sindhuli-Bardibas)</td>
+<td>B</td>
+<td><a href="https://kathmandupost.com/national/2015/01/22/bp-highway-construction-complete-after-20-years">Kathmandu
+Post</a>; <a href="https://wikipedia.com/wiki/BP_Highway">Wikipedia</a></td>
+</tr>
+<tr>
+<td>R08</td>
+<td>Nagdhunga-Sisnekhola tunnel</td>
+<td>B</td>
+<td><a href="https://kathmandupost.com/money/2023/02/21/nagdhunga-tunnel-project-deadline-extended-by-a-year">Kathmandu
+Post</a>; <a href="https://www.jica.go.jp/english/overseas/nepal/information/press/2026/1583892_70955.html">JICA</a></td>
+</tr>
+<tr>
+<td>R09</td>
+<td>Narayanghat-Butwal road widening (East-West Hwy)</td>
+<td>B</td>
+<td><a href="https://ekantipur.com/business/2025/07/19/butwal-narayangadh-road-barely-70-percent-work-in-7-years-deadline-being-extended-for-the-fourth-time-29-48.html">Ekantipur
+(Nepali)</a>; <a href="https://ekantipur.com/business/2026/03/03/3-km-of-blacktop-11-km-of-slope-on-the-narayangadh-butwal-road-11-42.html">Ekantipur
+(Nepali) (2)</a>; <a href="https://www.onlinekhabar.com/2022/08/1182464">Onlinekhabar
+(Nepali)</a>; <a href="https://kathmandupost.com/editorial/2026/01/07/forever-stuck">Kathmandu
+Post</a></td>
+</tr>
+<tr>
+<td>R10</td>
+<td>Mugling-Pokhara road (SASEC)</td>
+<td>B</td>
+<td><a href="https://ekantipur.com/business/2026/01/04/en/road-infrastructure-being-expanded-with-adb-loans-some-completed-some-slow-27-33.html">Ekantipur
+(Nepali)</a>; <a href="https://www.adb.org/projects/52097-002/main">ADB
+52097-002</a></td>
+</tr>
+<tr>
+<td>R11</td>
+<td>Kathmandu Ring Road Koteshwor-Kalanki widening</td>
+<td>B</td>
+<td><a href="https://thehimalayantimes.com/business/kalanki-koteshwor-section-ring-road-completed-july-2018/">Himalayan
+Times</a>; <a href="https://kathmandupost.com/money/2016/05/16/koteshwor-kalanki-road-expansion-delayed-by-a-year">Kathmandu
+Post</a></td>
+</tr>
+<tr>
+<td>R12</td>
+<td>Roads Connectivity Sector I (ADB)</td>
+<td>A</td>
+<td><a href="https://www.adb.org/projects/37266-032/main">ADB
+37266-032</a></td>
+</tr>
+<tr>
+<td>R13</td>
+<td>Road Sector Development Project (WB)</td>
+<td>A</td>
+<td><a href="https://projects.worldbank.org/en/projects-operations/project-detail/P095977">World
+Bank P095977</a></td>
+</tr>
+<tr>
+<td>R14</td>
+<td>Highway Project III (WB)</td>
+<td>A</td>
+<td><a href="https://projects.worldbank.org/en/projects-operations/project-detail/P010206">World
+Bank P010206</a></td>
+</tr>
+<tr>
+<td>R15</td>
+<td>East-West (Mahendra) Highway</td>
+<td>C</td>
+<td><a href="https://en.wikipedia.org/wiki/Mahendra_Highway">Wikipedia</a>; <a href="https://nepalitimes.com/the-east-is-east-and-west-is-west">Nepali
+Times</a></td>
+</tr>
+<tr>
+<td>A01</td>
+<td>Gautam Buddha International Airport (Bhairahawa)</td>
+<td>A</td>
+<td><a href="https://kathmandupost.com/money/2022/05/17/bhairahawa-goes-wow-as-second-international-airport-opens">Kathmandu
+Post</a>; <a href="https://www.adb.org/projects/38349-013/main">ADB
+38349-013</a></td>
+</tr>
+<tr>
+<td>A02</td>
+<td>Pokhara International Airport</td>
+<td>C</td>
+<td><a href="https://kathmandupost.com/money/2020/06/14/construction-of-new-airport-in-pokhara-on-track-despite-lockdown">Kathmandu
+Post</a>; <a href="https://www.globalconstructionreview.com/nepal-finally-inaugurates-pokhara-international-airport">Global
+Construction Review</a></td>
+</tr>
+<tr>
+<td>A03</td>
+<td>Nijgadh International Airport</td>
+<td>B</td>
+<td><a href="https://kathmandupost.com/national/2022/06/30/top-court-quashes-all-decisions-related-to-nijgadh-airport">Kathmandu
+Post</a></td>
+</tr>
+<tr>
+<td>W01</td>
+<td>Melamchi Water Supply Project</td>
+<td>C</td>
+<td><a href="https://english.onlinekhabar.com/timeline-how-it-took-23-years-for-nepal-to-take-melamchi-water-to-kathmandu.html">Onlinekhabar</a>;
+<a href="https://www.adb.org/sites/default/files/project-documents//31624-nep-mcs.pdf">ADB</a>;
+<a href="https://www.adb.org/projects/31624-013/main">ADB
+31624-013</a></td>
+</tr>
+<tr>
+<td>W02</td>
+<td>Kathmandu Valley Water Supply Improvement Project (ADB)</td>
+<td>A</td>
+<td><a href="https://www.adb.org/iati/iati-activities-np.xml">ADB</a>;
+<a href="https://www.adb.org/projects/34304-043/main">ADB
+34304-043</a></td>
+</tr>
+<tr>
+<td>I01</td>
+<td>Sikta Irrigation Project</td>
+<td>B</td>
+<td><a href="https://kathmandupost.com/national/2022/06/24/sikta-a-project-in-making-for-over-15-years-with-more-controversy-than-progress">Kathmandu
+Post</a>; <a href="https://www.myrepublica.nagariknetwork.com/news/half-built-in-20-years-siktas-cost-soars-to-rs-53-billion-69-53.html">Republica</a></td>
+</tr>
+<tr>
+<td>I02</td>
+<td>Babai Irrigation Project</td>
+<td>B</td>
+<td><a href="https://myrepublica.nagariknetwork.com/index.php/news/three-decades-on-babai-irrigation-project-still-incomplete">Republica</a>;
+<a href="https://kathmandupost.com/national/2025/08/16/babai-irrigation-project-brings-water-to-over-27-000-hectares">Kathmandu
+Post</a></td>
+</tr>
+<tr>
+<td>I03</td>
+<td>Bheri-Babai Diversion Multipurpose Project</td>
+<td>B</td>
+<td><a href="https://kathmandupost.com/money/2025/08/19/bheri-babai-diversion-project-stumbles-despite-early-tunnel-success">Kathmandu
+Post</a></td>
+</tr>
+<tr>
+<td>I03a</td>
+<td>Bheri-Babai diversion tunnel (TBM)</td>
+<td>B</td>
+<td><a href="https://kathmandupost.com/money/2019/04/16/early-breakthrough-in-bheri-babai-tunnel-sets-a-milestone-and-a-lesson-for-other-lagging-national-projects">Kathmandu
+Post</a></td>
+</tr>
+<tr>
+<td>I04</td>
+<td>Sunkoshi-Marin Diversion Multipurpose Project</td>
+<td>B</td>
+<td><a href="https://kathmandupost.com/money/2023/03/30/sunkoshi-marin-project-achieves-14-percent-physical-progress">Kathmandu
+Post</a></td>
+</tr>
+<tr>
+<td>I04a</td>
+<td>Sunkoshi-Marin diversion tunnel (TBM)</td>
+<td>B</td>
+<td><a href="https://kathmandupost.com/national/2024/05/08/sunkoshi-marin-diversion-tunnel-makes-breakthrough">Kathmandu
+Post</a>; <a href="https://www.waterpowermagazine.com/news/nepals-sunkoshi-marin-tunnel-completed-11-months-ahead-of-schedule/">Water
+Power Magazine</a></td>
+</tr>
+<tr>
+<td>I05</td>
+<td>Rani Jamara Kulariya irrigation modernisation phase 1</td>
+<td>A</td>
+<td><a href="https://projects.worldbank.org/en/projects-operations/project-detail/P118179">World
+Bank P118179</a></td>
+</tr>
+<tr>
+<td>I06</td>
+<td>Rani Jamara Kulariya phase 2</td>
+<td>B</td>
+<td><a href="https://projects.worldbank.org/pt/projects-operations/project-detail/P158364">World
+Bank project page</a>; <a href="https://projects.worldbank.org/en/projects-operations/project-detail/P158364">World
+Bank P158364</a></td>
+</tr>
+<tr>
+<td>I07</td>
+<td>Mahakali Irrigation Project phase III</td>
+<td>B</td>
+<td><a href="https://kathmandupost.com/national/2026/12/08/mahakali-irrigation-canals-run-dry-as-wheat-crops-need-water">Kathmandu
+Post</a></td>
+</tr>
+<tr>
+<td>I08</td>
+<td>Irrigation and Water Resources Management Project (WB)</td>
+<td>A</td>
+<td><a href="https://projects.worldbank.org/en/projects-operations/project-detail/P099296">World
+Bank P099296</a></td>
+</tr>
+<tr>
+<td>X01</td>
+<td>Motihari-Amlekhgunj petroleum pipeline</td>
+<td>B</td>
+<td><a href="https://www.gktoday.in/current-affairs/motihari-amlekhgunj-petroleum-pipeline-project-successfully-completed/">GKToday</a>;
+<a href="https://kathmandupost.com/national/2019/09/10/nepal-and-india-jointly-inaugurate-cross-border-petroleum-pipeline">Kathmandu
+Post</a></td>
+</tr>
+<tr>
+<td>X02</td>
+<td>Jaynagar-Kurtha railway</td>
+<td>B</td>
+<td><a href="https://kathmandupost.com/national/2018/12/31/janakpur-rail-project-nears-completion">Kathmandu
+Post</a>; <a href="https://www.railwaygazette.com/passenger/india-nepal-broad-gauge-passenger-train-service-launched/61314.article">Railway
+Gazette</a></td>
+</tr>
+<tr>
+<td>X03</td>
+<td>East-West Electric Railway</td>
+<td>B</td>
+<td><a href="https://kathmandupost.com/national/2026/06/09/nepal-s-pride-projects-dogged-by-delays-and-repeated-extensions">Kathmandu
+Post</a></td>
+</tr>
+<tr>
+<td>X04</td>
+<td>Birgunj Integrated Check Post</td>
+<td>B</td>
+<td><a href="https://kathmandupost.com/miscellaneous/2016/10/26/icp-on-nepali-side-will-be-ready-by-december">Kathmandu
+Post</a>; <a href="https://kathmandupost.com/national/2018/04/07/pm-oli-indian-pm-modi-jointly-inaugurates-birgunj-icp">Kathmandu
+Post (2)</a></td>
+</tr>
+<tr>
+<td>X05</td>
+<td>Biratnagar Integrated Check Post</td>
+<td>C</td>
+<td><a href="https://kathmandupost.com/national/2018/05/09/icp-in-morang-will-be-completed-by-dec-end">Kathmandu
+Post</a></td>
+</tr>
+<tr>
+<td>U01</td>
+<td>Post-earthquake private housing reconstruction</td>
+<td>C</td>
+<td><a href="https://thehimalayantimes.com/business/national-reconstruction-authority-completes-five-years-of-establishment">Himalayan
+Times</a>; <a href="https://www.worldbank.org/en/results/2020/09/29/post-earthquake-reconstruction-in-nepal-rebuilding-lives-one-home-at-a-time">World
+Bank</a></td>
+</tr>
+<tr>
+<td>U02</td>
+<td>Municipal Development and Earthquake Housing Reconstruction
+(WB)</td>
+<td>A</td>
+<td><a href="https://projects.worldbank.org/en/projects-operations/project-detail/P010326">World
+Bank P010326</a></td>
+</tr>
+</tbody>
+</table></div>
+<!-- project-sources:end -->
 <p><strong>Literature cited</strong></p>
 <ul>
 <li>Ansar, A., Flyvbjerg, B., Budzier, A. and Lunn, D. (2014). Should we
 build more large dams? The actual costs of hydropower megaproject
-development. <em>Energy Policy</em> 69.</li>
+development. <em>Energy Policy</em> 69. <a href="https://doi.org/10.1016/j.enpol.2013.10.069">doi:10.1016/j.enpol.2013.10.069</a></li>
 <li>Bajari, P. and Tadelis, S. (2001). Incentives versus transaction
 costs: a theory of procurement contracts. <em>RAND Journal of
-Economics</em> 32(3).</li>
+Economics</em> 32(3). <a href="https://doi.org/10.2307/2696361">doi:10.2307/2696361</a></li>
 <li>Bertrand, M., Burgess, R., Chawla, A. and Xu, G. (2020). The
 glittering prizes: career incentives and bureaucrat performance.
-<em>Review of Economic Studies</em> 87(2).</li>
+<em>Review of Economic Studies</em> 87(2). <a href="https://doi.org/10.1093/restud/rdz029">doi:10.1093/restud/rdz029</a></li>
 <li>Blume, L., Rubinfeld, D. and Shapiro, P. (1984). The taking of land:
 when should compensation be paid? <em>Quarterly Journal of
-Economics</em> 99(1).</li>
+Economics</em> 99(1). <a href="https://doi.org/10.2307/1885721">doi:10.2307/1885721</a></li>
 <li>Calveras, A., Ganuza, J.-J. and Hauk, E. (2004). Wild bids: gambling
 for resurrection in procurement contracts. <em>Journal of Regulatory
-Economics</em> 26(1).</li>
+Economics</em> 26(1). <a href="https://doi.org/10.1023/B:REGE.0000028013.76488.44">doi:10.1023/B:REGE.0000028013.76488.44</a></li>
 <li>Conley, T. and Decarolis, F. (2016). Detecting bidders groups in
 collusive auctions. <em>American Economic Journal: Microeconomics</em>
-8(2).</li>
+8(2). <a href="https://doi.org/10.1257/mic.20130254">doi:10.1257/mic.20130254</a></li>
 <li>Decarolis, F. (2014). Awarding price, contract performance, and bids
 screening: evidence from procurement auctions. <em>American Economic
-Journal: Applied Economics</em> 6(1).</li>
+Journal: Applied Economics</em> 6(1). <a href="https://doi.org/10.1257/app.6.1.108">doi:10.1257/app.6.1.108</a></li>
 <li>Demsetz, H. (1968). Why regulate utilities? <em>Journal of Law and
-Economics</em> 11(1).</li>
+Economics</em> 11(1). <a href="https://doi.org/10.1086/466643">doi:10.1086/466643</a></li>
 <li>Dewatripont, M. and Maskin, E. (1995). Credit and efficiency in
 centralized and decentralized economies. <em>Review of Economic
-Studies</em> 62(4).</li>
+Studies</em> 62(4). <a href="https://doi.org/10.2307/2298076">doi:10.2307/2298076</a></li>
 <li>Drazen, A. and Eslava, M. (2010). Electoral manipulation via
 voter-friendly spending. <em>Journal of Development Economics</em>
-92(1).</li>
+92(1). <a href="https://doi.org/10.1016/j.jdeveco.2009.01.001">doi:10.1016/j.jdeveco.2009.01.001</a></li>
 <li>Engel, E., Fischer, R. and Galetovic, A. (2014). <em>The Economics
-of Public-Private Partnerships</em>. Cambridge University Press.</li>
+of Public-Private Partnerships</em>. Cambridge University Press. <a href="https://doi.org/10.1017/CBO9781139565615">doi:10.1017/CBO9781139565615</a></li>
 <li>Esty, B. (2004). Why study large projects? An introduction to
 research on project finance. <em>European Financial Management</em>
-10(2).</li>
+10(2). <a href="https://doi.org/10.1111/j.1354-7798.2004.00247.x">doi:10.1111/j.1354-7798.2004.00247.x</a></li>
 <li>Flyvbjerg, B. (2008). Curbing optimism bias and strategic
 misrepresentation in planning: reference class forecasting in practice.
-<em>European Planning Studies</em> 16(1).</li>
+<em>European Planning Studies</em> 16(1). <a href="https://doi.org/10.1080/09654310701747936">doi:10.1080/09654310701747936</a></li>
 <li>Flyvbjerg, B., Bruzelius, N. and Rothengatter, W. (2003).
-<em>Megaprojects and Risk</em>. Cambridge University Press.</li>
+<em>Megaprojects and Risk</em>. Cambridge University Press. <a href="https://doi.org/10.1017/CBO9781107050891">doi:10.1017/CBO9781107050891</a></li>
 <li>Flyvbjerg, B. and Sunstein, C. (2016). The principle of the
-malevolent hiding hand. <em>Social Research</em> 83(4).</li>
+malevolent hiding hand. <em>Social Research</em> 83(4). <a href="https://doi.org/10.1353/sor.2016.0063">doi:10.1353/sor.2016.0063</a></li>
 <li>Ghatak, M., Mitra, S., Mookherjee, D. and Nath, A. (2013). Land
 acquisition and compensation: what really happened in Singur?
-<em>Economic and Political Weekly</em> 48(21).</li>
+<em>Economic and Political Weekly</em> 48(21). <a href="https://personal.lse.ac.uk/ghatak/singur.pdf">Free PDF (LSE)</a>;
+<a href="https://researchonline.lse.ac.uk/id/eprint/50698">LSE Research
+Online</a></li>
 <li>Ghatak, M. and Mookherjee, D. (2014). Land acquisition for
 industrialization and compensation of displaced farmers. <em>Journal of
-Development Economics</em> 110.</li>
+Development Economics</em> 110. <a href="https://doi.org/10.1016/j.jdeveco.2013.01.001">doi:10.1016/j.jdeveco.2013.01.001</a></li>
 <li>Guasch, J. L. (2004). <em>Granting and Renegotiating Infrastructure
-Concessions: Doing It Right</em>. World Bank.</li>
+Concessions: Doing It Right</em>. World Bank. <a href="https://openknowledge.worldbank.org/entities/publication/a50cbcc8-8f22-50d5-b273-f06ea4723e99">World
+Bank Open Knowledge Repository</a></li>
 <li>Hart, O. (2003). Incomplete contracts and public ownership: remarks,
 and an application to public-private partnerships. <em>Economic
-Journal</em> 113(486).</li>
+Journal</em> 113(486). <a href="https://doi.org/10.1111/1468-0297.00119">doi:10.1111/1468-0297.00119</a></li>
 <li>Hart, O., Shleifer, A. and Vishny, R. (1997). The proper scope of
-government. <em>Quarterly Journal of Economics</em> 112(4).</li>
+government. <em>Quarterly Journal of Economics</em> 112(4). <a href="https://doi.org/10.1162/003355300555448">doi:10.1162/003355300555448</a></li>
 <li>Heller, M. and Hills, R. (2008). Land assembly districts.
-<em>Harvard Law Review</em> 121(6).</li>
+<em>Harvard Law Review</em> 121(6). <a href="https://scholarship.law.columbia.edu/faculty_scholarship/2068">Columbia
+Law School Scholarship Archive</a></li>
 <li>Hirschman, A. O. (1967). <em>Development Projects Observed</em>.
-Brookings Institution.</li>
+Brookings Institution. <a href="https://doi.org/10.5040/9780815755746">doi:10.5040/9780815755746</a>
+(Brookings Classics edition)</li>
 <li>Holmström, B. and Milgrom, P. (1991). Multitask principal-agent
-analyses. <em>Journal of Law, Economics, and Organization</em> 7.</li>
+analyses. <em>Journal of Law, Economics, and Organization</em> 7. <a href="https://doi.org/10.1093/jleo/7.special_issue.24">doi:10.1093/jleo/7.special_issue.24</a></li>
 <li>Hong, Y.-H. and Needham, B. (eds.) (2007). <em>Analyzing Land
-Readjustment</em>. Lincoln Institute of Land Policy.</li>
+Readjustment</em>. Lincoln Institute of Land Policy. <a href="https://www.lincolninst.edu/publications/books/analyzing-land-readjustment/">Lincoln
+Institute page</a>; <a href="https://www.lincolninst.edu/app/uploads/2024/04/analyzing-land-readjustment-full.pdf">free
+full-text PDF</a></li>
 <li>IMF (2015). <em>Making Public Investment More Efficient</em>. Staff
-report.</li>
+report. <a href="https://www.imf.org/external/pp/longres.aspx?id=4959">IMF policy
+paper page</a>; <a href="https://infrastructuregovern.imf.org/content/dam/PIMA/Forum/IGEUR/Resources/Making%20Public%20Investment%20More%20Efficient%202015.pdf">PDF</a></li>
 <li>Iossa, E. and Martimort, D. (2015). The simple microeconomics of
 public-private partnerships. <em>Journal of Public Economic Theory</em>
-17(1).</li>
+17(1). <a href="https://doi.org/10.1111/jpet.12114">doi:10.1111/jpet.12114</a></li>
 <li>Iyer, L. and Mani, A. (2012). Traveling agents: political change and
 bureaucratic turnover in India. <em>Review of Economics and
-Statistics</em> 94(3).</li>
+Statistics</em> 94(3). <a href="https://doi.org/10.1162/REST_a_00183">doi:10.1162/REST_a_00183</a></li>
 <li>Kahneman, D. and Tversky, A. (1979). Intuitive prediction: biases
 and corrective procedures. <em>TIMS Studies in Management Science</em>
-12.</li>
+12. <a href="https://apps.dtic.mil/sti/pdfs/ADA047747.pdf">Original 1977
+technical report (DTIC, PDF)</a>; reprinted in <a href="https://www.cambridge.org/core/books/judgment-under-uncertainty/intuitive-prediction-biases-and-corrective-procedures/3A2F2ECDC508C662BE17C0FE5FD73C90"><em>Judgment
+under Uncertainty</em> (1982)</a></li>
 <li>Kominers, S. D. and Weyl, E. G. (2012). Holdout in the assembly of
 complements: a problem for market design. <em>American Economic
-Review</em> 102(3).</li>
+Review</em> 102(3). <a href="https://doi.org/10.1257/aer.102.3.360">doi:10.1257/aer.102.3.360</a></li>
 <li>Kornai, J. (1986). The soft budget constraint. <em>Kyklos</em>
-39(1). Kornai, J., Maskin, E. and Roland, G. (2003). Understanding the
-soft budget constraint. <em>Journal of Economic Literature</em>
-41(4).</li>
+39(1). <a href="https://doi.org/10.1111/j.1467-6435.1986.tb01252.x">doi:10.1111/j.1467-6435.1986.tb01252.x</a></li>
+<li>Kornai, J., Maskin, E. and Roland, G. (2003). Understanding the soft
+budget constraint. <em>Journal of Economic Literature</em> 41(4). <a href="https://doi.org/10.1257/jel.41.4.1095">doi:10.1257/jel.41.4.1095</a></li>
 <li>Kremer, M. (1993). The O-ring theory of economic development.
-<em>Quarterly Journal of Economics</em> 108(3).</li>
+<em>Quarterly Journal of Economics</em> 108(3). <a href="https://doi.org/10.2307/2118400">doi:10.2307/2118400</a></li>
 <li>Laffont, J.-J. and Tirole, J. (1993). <em>A Theory of Incentives in
-Procurement and Regulation</em>. MIT Press.</li>
+Procurement and Regulation</em>. MIT Press. <a href="https://ideas.repec.org/b/mtp/titles/0262121743.html">RePEc/IDEAS
+listing</a></li>
 <li>Lewis, G. and Bajari, P. (2011). Procurement contracting with time
 incentives: theory and evidence. <em>Quarterly Journal of Economics</em>
-126(3).</li>
+126(3). <a href="https://doi.org/10.1093/qje/qjr026">doi:10.1093/qje/qjr026</a></li>
 <li>Lewis, G. and Bajari, P. (2014). Moral hazard, incentive contracts,
 and risk: evidence from procurement. <em>Review of Economic Studies</em>
-81(3).</li>
+81(3). <a href="https://doi.org/10.1093/restud/rdu002">doi:10.1093/restud/rdu002</a></li>
 <li>Olken, B. (2007). Monitoring corruption: evidence from a field
-experiment in Indonesia. <em>Journal of Political Economy</em>
-115(2).</li>
+experiment in Indonesia. <em>Journal of Political Economy</em> 115(2).
+<a href="https://doi.org/10.1086/517935">doi:10.1086/517935</a></li>
 <li>Rasul, I. and Rogger, D. (2018). Management of bureaucrats and
 public service delivery: evidence from the Nigerian civil service.
-<em>Economic Journal</em> 128(608).</li>
+<em>Economic Journal</em> 128(608). <a href="https://doi.org/10.1111/ecoj.12418">doi:10.1111/ecoj.12418</a></li>
 <li>Roll, M. (ed.) (2014). <em>The Politics of Public Sector
 Performance: Pockets of Effectiveness in Developing Societies</em>.
-Routledge.</li>
+Routledge. <a href="https://doi.org/10.4324/9781315857718">doi:10.4324/9781315857718</a></li>
 <li>Shleifer, A. (1985). A theory of yardstick competition. <em>RAND
-Journal of Economics</em> 16(3).</li>
+Journal of Economics</em> 16(3). <a href="https://doi.org/10.2307/2555560">doi:10.2307/2555560</a></li>
 <li>Singh, R. (2010). Delays and cost overruns in infrastructure
 projects: extent, causes and remedies. <em>Economic and Political
-Weekly</em> 45(21).</li>
-<li>US Office of Management and Budget. Circular A-11, capital
-programming guide (full funding policy).</li>
+Weekly</em> 45(21). <a href="https://ideas.repec.org/p/cde/cdewps/181.html">Working paper
+version (Delhi School of Economics, RePEc)</a>; <a href="https://indiaenvironmentportal.org.in/articles/delays-and-cost-overruns-in-infrastructure-projects-extent-causes-and-remedies">India
+Environment Portal copy</a></li>
+<li>US Office of Management and Budget. Circular A-11, <a href="https://www.whitehouse.gov/wp-content/uploads/2025/08/CPG.pdf">Capital
+Programming Guide</a> and <a href="https://www.whitehouse.gov/wp-content/uploads/2025/08/s31.pdf">Section
+31</a> (PDFs, 2025 edition).</li>
 <li>Williams, M. (2017). The political economy of unfinished development
 projects: corruption, clientelism, or collective choice? <em>American
-Political Science Review</em> 111(4).</li>
+Political Science Review</em> 111(4). <a href="https://doi.org/10.1017/S0003055417000351">doi:10.1017/S0003055417000351</a></li>
 </ul>
 </section>
 
