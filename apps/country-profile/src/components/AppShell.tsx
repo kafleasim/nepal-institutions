@@ -17,9 +17,12 @@ export function AppShell() {
             <NavLink to="/country" className={navLinkClass}>
               Country profile
             </NavLink>
-            {/* Nepal fork: Country space removed from the nav; Capital expenditure added */}
+            {/* Nepal fork: Country space removed from the nav; Capital expenditure and Report added */}
             <NavLink to="/capital-expenditure" className={navLinkClass}>
               Capital expenditure
+            </NavLink>
+            <NavLink to="/report" className={navLinkClass}>
+              Report
             </NavLink>
           </nav>
         </div>
